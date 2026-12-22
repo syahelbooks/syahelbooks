@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#39491f">
+  <meta name="description" content="Temukan buku favoritmu di Syahel Books.">
+  <title>Syahel Books — Find Your Next Story</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="mobile-menu-wrap">
+      <button class="menu-dots" id="menuDots" type="button"
+        aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="mobile-menu" id="mobileMenu">
+        <a href="#collection">Koleksi Buku</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </div>
+
+    <a class="brand" href="#collection" aria-label="Syahel Books">
+      <img id="syahelLogo" src="logo-syahel.png" alt="Syahel Books">
+      <span class="brand-text">
+        <strong>Syahel <em>Books</em></strong>
+      </span>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="#collection">Koleksi Buku</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="cart-trigger" id="openCart" type="button" aria-label="Buka keranjang">
+        <svg viewBox="0 0 24 24" width="23" height="23"
+          fill="none" stroke="currentColor" stroke-width="1.7"
+          stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="9" cy="21" r="1"/>
+          <circle cx="19" cy="21" r="1"/>
+          <path d="M2 3h2l2.5 12.5a2 2 0 0 0 2 1.5h9.7a2 2 0 0 0 2-1.6L22 8H5"/>
+        </svg>
+        <span>Keranjang</span>
+        <i id="cartCount">0</i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section collection" id="collection">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">THE BOOKSHELF</div>
+          <h2>Temukan bacaan<br><em>favoritmu.</em></h2>
+        </div>
+      </div>
+
+      <div class="catalogue-tools">
+        <div class="category-tabs" id="categoryTabs">
+          <button class="active" data-category="Semua">Semua</button>
+          <button data-category="Klasik">Klasik</button>
+          <button data-category="Komik">Komik</button>
+          <button data-category="Fiksi">Fiksi</button>
+          <button data-category="Pengembangan Diri">Pengembangan Diri</button>
+          <button data-category="Sejarah">Sejarah</button>
+          <button data-category="Teknologi">Teknologi</button>
+        </div>
+
+        <div class="search-sort">
+          <input id="searchInput" type="search" placeholder="Cari judul atau penulis...">
+          <select id="sortSelect">
+            <option value="featured">Urutan pilihan</option>
+            <option value="low">Harga terendah</option>
+            <option value="high">Harga tertinggi</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+
+      <div class="catalogue-foot">
+        <span>BOOKS FOR EVERY KIND OF CURIOUS MIND</span>
+        <span id="productCount">0 BOOKS</span>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <p class="stephen-quote">"Books are a uniquely portable magic."</p>
+      <small>— STEPHEN KING —</small>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-grid">
+      <div class="footer-intro">
+        <div class="footer-wordmark">Syahel <em>Books.</em></div>
+        <p>
+          A little world between pages.<br>
+          Temukan cerita yang tepat untukmu.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h4>EXPLORE</h4>
+        <a href="#collection">Koleksi Buku</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>CONTACT</h4>
+        <a id="footerWhatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a id="footerEmail"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=syahelbooks@gmail.com"
+          target="_blank" rel="noopener noreferrer">
+          Email: syahelbooks@gmail.com
+        </a>
+        <span>Senin – Jumat<br>09.00 – 21.00 WIB</span>
+        <span>Sabtu – Minggu<br>09.00 – 23.00 WIB</span>
+      </div>
+
+      <div class="footer-column">
+        <h4>FOLLOW US</h4>
+        <a id="instagramLink" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span>Ikuti kabar dan koleksi terbaru kami.</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> SYAHEL BOOKS.</span>
+      <span>READ A LITTLE. DREAM A LOT.</span>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-heading">
+      <div>
+        <small>YOUR SHOPPING CART</small>
+        <h3>Keranjang Belanja.</h3>
+      </div>
+      <button class="close-button" id="closeCart" type="button">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-summary" id="cartSummary">
+      <div class="subtotal">
+        <span>Subtotal</span>
+        <b id="cartSubtotal">Rp0</b>
+      </div>
+      <small>Ongkir akan dikonfirmasi saat pemesanan.</small>
+      <button class="checkout-button" id="checkoutBtn" type="button">
+        Lanjut ke checkout →
+      </button>
+    </div>
+  </aside>
+
+  <section class="checkout-modal" id="checkoutModal">
+    <div class="drawer-heading">
+      <div>
+        <small>ORDER DETAILS</small>
+        <h3>Detail Pesanan</h3>
+      </div>
+      <button class="close-button" id="closeCheckout" type="button">×</button>
+    </div>
+
+    <form id="checkoutForm">
+      <label>
+        Nama Lengkap
+        <input name="name" type="text" autocomplete="name" required placeholder="Nama Penerima">
+      </label>
+
+      <label>
+        Nomor WhatsApp
+        <input name="phone" type="tel" inputmode="numeric" autocomplete="tel"
+          pattern="[0-9]{9,15}" minlength="9" maxlength="15"
+          title="Masukkan nomor WhatsApp berupa 9–15 angka."
+          required placeholder="Nomor WhatsApp">
+      </label>
+
+      <label>
+        Alamat Pengiriman
+        <textarea name="address" rows="3" required placeholder="Alamat Lengkap"></textarea>
+      </label>
+
+      <label>
+        Catatan Pesanan
+        <textarea name="notes" rows="2" placeholder="Catatan Tambahan (Opsional)"></textarea>
+      </label>
+
+      <div class="checkout-total">
+        <span>Total Sementara</span>
+        <b id="checkoutTotal">Rp0</b>
+      </div>
+
+      <button class="checkout-button" type="submit">
+        Kirim pesanan via WhatsApp ↗
+      </button>
+
+      <p class="form-note">Periksa kembali detail pesanan sebelum mengirim.</p>
+    </form>
+  </section>
+
+  <div class="toast" id="toast" role="status">Ditambahkan ke keranjang</div>
+
+  <script src="script.js"></script>
+
+  <script>
+    const menuDots = document.getElementById("menuDots");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    if (menuDots && mobileMenu) {
+      menuDots.addEventListener("click", function () {
+        const isOpen = mobileMenu.classList.toggle("show");
+        menuDots.classList.toggle("active", isOpen);
+        menuDots.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      mobileMenu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          mobileMenu.classList.remove("show");
+          menuDots.classList.remove("active");
+          menuDots.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      document.addEventListener("click", function (event) {
+        if (!event.target.closest(".mobile-menu-wrap")) {
+          mobileMenu.classList.remove("show");
+          menuDots.classList.remove("active");
+          menuDots.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+
+    const phoneInput = document.querySelector('#checkoutForm input[name="phone"]');
+
+    if (phoneInput) {
+      phoneInput.addEventListener("input", function () {
+        this.value = this.value.replace(/[^0-9]/g, "").slice(0, 15);
+      });
+    }
+  </script>
+</body>
+</html>
