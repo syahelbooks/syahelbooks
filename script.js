@@ -1,3 +1,4 @@
+
 // ==========================================
 // SYAHEL BOOKS - JAVASCRIPT FINAL REVISI
 // ==========================================
@@ -1071,6 +1072,19 @@ function setupProductDetail() {
       overflow-wrap: anywhere;
     }
 
+    /* KONDISI BUKU */
+    .book-condition-value {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      padding: 6px 12px;
+      border-radius: 20px;
+      background: var(--sand,#e9e3d5);
+      color: var(--olive,#39491f);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
     .book-detail-note {
       margin: 25px 0 0;
       color: var(--muted,#858477);
@@ -1269,6 +1283,16 @@ function setupProductDetail() {
                 <dd id="bookDetailCategory"></dd>
               </div>
 
+              <div>
+                <dt>Kondisi Buku</dt>
+                <dd>
+                  <span
+                    id="bookDetailCondition"
+                    class="book-condition-value"
+                  ></span>
+                </dd>
+              </div>
+
             </dl>
 
           </div>
@@ -1341,6 +1365,10 @@ function setupProductDetail() {
       book.language || "Belum ditambahkan.";
 
     $("bookDetailCategory").textContent = book.category;
+
+    // MENAMPILKAN KONDISI BUKU DARI DATA PRODUK
+    $("bookDetailCondition").textContent =
+      book.condition || "Belum ditentukan.";
 
     backdrop.classList.add("show");
     backdrop.setAttribute("aria-hidden", "false");
