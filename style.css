@@ -1279,3 +1279,27 @@ img { max-width: 100%; display: block; }
   padding: 6px 12px;
   border-radius: 20px;
 }
+
+/* ==========================================
+   KONDISI BUKU - DETAIL PRODUK
+========================================== */
+
+#bookDetailCondition {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: var(--sand);
+  color: var(--olive);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+#bookDetailConditionDescription {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
