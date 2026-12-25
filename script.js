@@ -1,4 +1,3 @@
-
 // ==========================================
 // SYAHEL BOOKS - JAVASCRIPT FINAL REVISI
 // ==========================================
@@ -23,52 +22,52 @@ const products = [
     category: "Fiksi, Komik",
     price: 15000,
     image: "buku-01.jpg",
-    synopsis: "Kehidupan Shiomi sebagai siswi SMP semakin rumit ketika urusan dunia yakuza kembali mengusik kesehariannya. Ia harus menjaga identitas barunya sambil menghadapi berbagai kejadian bersama teman-teman sekolahnya.",
+    synopsis: "Mengisahkan lanjutan penyamaran Gen Shiomi—bos yakuza terkuat di Jepang—yang terpaksa menjalani kehidupan sebagai siswi SMP bernama Shiomi Iwao demi menghindari ancaman pembunuhan.",
     publisher: "Elex Media Komputindo",
-    tahun terbit: "2021",
-    ISBN: "9786230027406",
+    tahunTerbit: "2021",
+    isbn: "9786230027406",
     condition: "Preloved",
     language: "Indonesia"
   },
   {
     id: 2,
-    title: "Jagat Bumilagit Pusaka: Mata Malaikat",
-    author: "Ganes T.H, Fajar Sungging",
+    title: "Jagat Bumilangit Pusaka: Mata Malaikat",
+    author: "Ganes T.H. dan Fajar Sungging",
     category: "Fiksi, Komik",
     price: 15000,
     image: "buku-02.jpg",
     synopsis: "Runtah, seorang anak yang terlahir buta dan ditolak oleh lingkungannya, berusaha mengubah nasib. Ia melatih kemampuan untuk mengenali keadaan melalui suara hingga menjadikannya kekuatan dalam menghadapi musuh.",
-    publisher: "PT. Gramedia Pustaka Utama - M&C!",
-    tahun terbit: "2021",
-    ISBN: "9786230304880",
+    publisher: "PT. Gramedia Pustaka Utama- M&C!",
+    tahunTerbit: "2021",
+    isbn: "9786230304880",
     condition: "Preloved",
     language: "Indonesia"
   },
   {
     id: 3,
     title: "Mahasiswa Juga Bisa Kaya: Berbisnis dan Sukses Sejak Mahasiswa",
-    author: "Yanuardi Syukur & Rully Nasrullah",
+    author: "Rully Nasrullah & Yanuardi Syukur",
     category: "Non Fiksi, Bisnis dan Keuangan",
     price: 15000,
     image: "buku-03.jpeg",
     synopsis: "Buku ini membahas peluang mahasiswa untuk membangun bisnis sejak masih kuliah, mulai dari menemukan ide usaha, mengembangkan kemampuan berwirausaha, hingga meraih kesuksesan.",
     publisher: "Kataelha",
-    tahun terbit: "2010",
-    ISBN: "9786029629699",
+    tahunTerbit: "2010",
+    isbn: "9786029629699",
     condition: "Preloved",
     language: "Indonesia"
   },
   {
     id: 4,
-    title: "History of Public Libraries in Great Britain, 1845–1975",
+    title: "History of Public Libraries in Great Britain 1845-1975",
     author: "Thomas Kelly",
     category: "Non Fiksi, Sejarah, Old Book",
     price: 150000,
     image: "buku-04.jpeg",
     synopsis: "Membahas sejarah perkembangan perpustakaan umum di Inggris, mulai dari awal pembentukannya hingga perubahan layanan dan perannya dalam kehidupan masyarakat.",
     publisher: "Library Association Publishing",
-    tahun terbit: "1977",
-    ISBN: "0853652392",
+    tahunTerbit: "1977",
+    isbn: "0853652392",
     condition: "Preloved",
     language: "Inggris"
   },
@@ -76,47 +75,55 @@ const products = [
     id: 5,
     title: "Shiomi-Chan Vol. 3",
     author: "Kazurou Inoue",
-    category: "Komik",
-    price: 20000,
+    category: "Fiksi, Komik",
+    price: 15000,
     image: "buku-05.jpg",
     synopsis: "Berbagai kejadian di sekolah membuat Shiomi semakin dekat dengan teman-temannya. Namun, masa lalunya sebagai pemimpin yakuza tetap menjadi bagian dari kehidupannya yang tidak mudah ditinggalkan.",
     publisher: "Elex Media Komputindo",
+    tahunTerbit: "2021",
+    isbn: "9786230028489",
     condition: "Preloved",
     language: "Indonesia"
   },
   {
     id: 6,
-    title: "Craig Kennedy on the Farm",
+    title: "Craig Kennedy On The Farm",
     author: "Arthur B. Reeve",
-    category: "Fiksi",
-    price: 105000,
+    category: "Fiksi, Old Book",
+    price: 125000,
     image: "buku-06.jpeg",
     synopsis: "Craig Kennedy, seorang detektif ilmiah, menghadapi persoalan misterius di lingkungan pedesaan dengan memanfaatkan pengamatan, pengetahuan ilmiah, dan penalaran logis.",
     publisher: "Grosset & Dunlap",
+    tahunTerbit: "1925",
+    isbn: "-",
     condition: "Preloved",
     language: "Inggris"
   },
   {
     id: 7,
-    title: "Happiness Is Home Made",
+    title: "Happiness Is Homemade",
     author: "Puty Puar",
-    category: "Pengembangan Diri",
-    price: 15000,
+    category: "Fiksi, Pengembangan Diri",
+    price: 45000,
     image: "buku-07.jpeg",
     synopsis: "Buku ilustrasi yang mengajak pembaca menemukan kebahagiaan melalui hal-hal sederhana dalam kehidupan sehari-hari, seperti rasa syukur, hubungan dengan orang lain, dan momen kecil yang bermakna.",
-    publisher: "Bentang Pustaka",
+    publisher: "PT. Bentang Pustaka",
+    tahunTerbit: "2019",
+    isbn: "9786024305154",
     condition: "Preloved",
     language: "Indonesia"
   },
   {
     id: 8,
-    title: "Shiomi-chan Vol. 5",
+    title: "Shiomi-Chan Vol. 5",
     author: "Kazurou Inoue",
-    category: "Komik",
-    price: 20000,
+    category: "Fiksi, Komik",
+    price: 15000,
     image: "buku-08.jpg",
     synopsis: "Shiomi menghadapi konflik terakhir yang mengancam keselamatan dirinya dan orang-orang terdekatnya. Volume ini menjadi penutup kisah komedi tentang mantan bos yakuza yang menjalani kehidupan sebagai siswi SMP.",
     publisher: "Elex Media Komputindo",
+    tahunTerbit: "2021",
+    isbn: "9786230030970",
     condition: "Preloved",
     language: "Indonesia"
   },
@@ -124,35 +131,41 @@ const products = [
     id: 9,
     title: "Paradise Lost",
     author: "John Milton",
-    category: "Klasik",
-    price: 25000,
+    category: "Fiksi, Klasik",
+    price: 75000,
     image: "buku-09.jpeg",
     synopsis: "Puisi epik tentang pemberontakan Satan, kejatuhan manusia, serta kisah Adam dan Hawa yang terusir dari Taman Eden.",
     publisher: "Norris Book",
+    tahunTerbit: "2026",
+    isbn: "9786238998234",
     condition: "Baru",
     language: "Inggris"
   },
   {
     id: 10,
-    title: "Shiomi-chan Vol. 4",
+    title: "Shiomi-Chan Vol. 4",
     author: "Kazurou Inoue",
-    category: "Komik",
-    price: 20000,
+    category: "Fiksi, Komik",
+    price: 15000,
     image: "buku-10.jpg",
     synopsis: "Kehidupan ganda Shiomi semakin menghadirkan situasi lucu sekaligus menegangkan. Ia berusaha melindungi orang-orang di sekitarnya ketika masalah dari dunia lamanya kembali muncul.",
     publisher: "Elex Media Komputindo",
+    tahunTerbit: "2021",
+    isbn: "9786230029516",
     condition: "Preloved",
     language: "Indonesia"
   },
   {
     id: 11,
-    title: "Shiomi-chan Vol. 1",
+    title: "Shiomi-Chan Vol. 1",
     author: "Kazurou Inoue",
-    category: "Komik",
-    price: 20000,
+    category: "Fiksi, Komik",
+    price: 15000,
     image: "buku-11.jpg",
     synopsis: "Gen Shiomi, bos yakuza yang sedang terancam nyawanya, menjalani operasi plastik dan berubah penampilan menjadi siswi SMP bernama Shiomi. Ia harus beradaptasi dengan kehidupan sekolah yang sangat berbeda dari dunia yakuza.",
     publisher: "Elex Media Komputindo",
+    tahunTerbit: "2021",
+    isbn: "9786230025877",
     condition: "Preloved",
     language: "Indonesia"
   },
@@ -160,11 +173,13 @@ const products = [
     id: 12,
     title: "Kamu Terlalu Banyak Bercanda",
     author: "Marchella FP",
-    category: "Fiksi",
-    price: 30000,
+    category: "Fiksi, Pengembangan Diri",
+    price: 45000,
     image: "buku-12.jpeg",
     synopsis: "Berisi kumpulan surat dan catatan Awan selama kurang lebih sepuluh tahun. Melalui tulisan-tulisannya, Awan mengungkapkan kesedihan, kekecewaan, ketakutan, dan proses memahami perasaan sendiri.",
-    publisher: "PT Kebahagiaan Itu Sederhana (KIS)",
+    publisher: "PT. Kebahagiaan Itu Sederhana (KIS)",
+    tahunTerbit: "2019",
+    isbn: "9786239067106",
     condition: "Preloved",
     language: "Indonesia"
   },
@@ -172,11 +187,13 @@ const products = [
     id: 13,
     title: "The Secret Case of S.H. Vol. 1",
     author: "Kaihei Nakahara",
-    category: "Komik",
-    price: 20000,
+    category: "Fiksi, Komik",
+    price: 15000,
     image: "buku-13.jpg",
     synopsis: "Sebuah kisah misteri yang memperkenalkan kasus-kasus aneh dengan unsur supernatural dan ketegangan. Tokoh-tokohnya mulai menghadapi kejadian yang sulit dijelaskan secara biasa.",
     publisher: "Elex Media Komputindo",
+    tahunTerbit: "2015",
+    isbn: "9786020271101",
     condition: "Preloved",
     language: "Indonesia"
   },
@@ -184,11 +201,13 @@ const products = [
     id: 14,
     title: "The Secret Case of S.H. Vol. 2",
     author: "Kaihei Nakahara",
-    category: "Komik",
-    price: 20000,
+    category: "Fiksi, Komik",
+    price: 15000,
     image: "buku-14.jpg",
     synopsis: "Misteri yang telah diperkenalkan sebelumnya berlanjut menuju penyelesaian. Berbagai petunjuk dan kejadian supernatural membawa cerita menuju akhir yang penuh ketegangan.",
     publisher: "Elex Media Komputindo",
+    tahunTerbit: "2015",
+    isbn: "9786020271118",
     condition: "Preloved",
     language: "Indonesia"
   },
@@ -196,35 +215,41 @@ const products = [
     id: 15,
     title: "Notes from Underground",
     author: "Fyodor Dostoevsky",
-    category: "Klasik",
-    price: 25000,
+    category: "Fiksi, Klasik",
+    price: 65000,
     image: "buku-15.jpeg",
     synopsis: "Mengisahkan seorang mantan pegawai pemerintah yang mengasingkan diri dari masyarakat. Melalui pemikirannya, pembaca diajak memahami konflik batin, kesepian, dan kritik terhadap kehidupan sosial.",
     publisher: "Bahtera Books",
+    tahunTerbit: "2026",
+    isbn: "9786349720915",
     condition: "Preloved",
-    language: "Indonesia"
+    language: "Inggris"
   },
   {
     id: 16,
     title: "Madame Bovary",
     author: "Gustave Flaubert",
-    category: "Klasik",
-    price: 25000,
+    category: "Fiksi, Klasik",
+    price: 80000,
     image: "buku-16.jpeg",
     synopsis: "Emma Bovary merasa tidak puas dengan kehidupan rumah tangganya dan mendambakan kehidupan romantis yang penuh kemewahan. Keinginannya membawa dirinya pada berbagai keputusan yang mengubah hidupnya.",
     publisher: "Norris Book",
+    tahunTerbit: "2026",
+    isbn: "9786238971336",
     condition: "Baru",
     language: "Inggris"
   },
   {
     id: 17,
-    title: "Text Mining",
+    title: "Text Mining - Analisis Medsos, Kekuatan Brand & Intelejen Internet",
     author: "Onno W. Purbo",
-    category: "Teknologi",
-    price: 15000,
+    category: "Non Fiksi, Teknologi",
+    price: 40000,
     image: "buku-17.jpeg",
     synopsis: "Membahas teknik pengolahan dan analisis data teks dari internet, termasuk media sosial. Buku ini juga mengenalkan penggunaan Python untuk mengambil, mengolah, dan menganalisis informasi digital.",
     publisher: "Penerbit Andi",
+    tahunTerbit: "2019",
+    isbn: "9789792995183",
     condition: "Preloved",
     language: "Indonesia"
   },
@@ -232,11 +257,13 @@ const products = [
     id: 18,
     title: "Great Expectations",
     author: "Charles Dickens",
-    category: "Klasik",
-    price: 25000,
+    category: "Fiksi, Klasik",
+    price: 95000,
     image: "buku-18.jpeg",
     synopsis: "Pip, seorang anak yatim, memperoleh kesempatan untuk mengubah kehidupannya. Dalam perjalanan menuju kehidupan yang lebih baik, ia belajar tentang cinta, persahabatan, ambisi, dan arti menjadi manusia yang baik.",
     publisher: "Norris Book",
+    tahunTerbit: "2024",
+    isbn: "9786238920327",
     condition: "Baru",
     language: "Inggris"
   },
@@ -244,23 +271,27 @@ const products = [
     id: 19,
     title: "Python untuk Programmer Pemula",
     author: "Jubilee Enterprise",
-    category: "Teknologi",
-    price: 20000,
+    category: "Non Fiksi, Teknologi",
+    price: 45000,
     image: "buku-19.jpg",
     synopsis: "Panduan dasar untuk mempelajari bahasa pemrograman Python. Pembahasannya meliputi instalasi, struktur program, variabel, fungsi, percabangan, perulangan, modul, hingga pengelolaan database menggunakan Python dan MySQL.",
     publisher: "Elex Media Komputindo",
+    tahunTerbit: "2019",
+    isbn: "9786020496894",
     condition: "Preloved",
     language: "Indonesia"
   },
   {
     id: 20,
     title: "Hitam Putih",
-    author: "Edelynn Tobing",
+    author: "Budi Satrio",
     category: "Fiksi",
-    price: 15000,
+    price: 35000,
     image: "buku-20.jpeg",
-    synopsis: "Sebuah kisah personal tentang pengalaman penulis dalam menghadapi pergulatan batin dan melihat kehidupan dari sudut pandang yang berbeda. Buku ini mengajak pembaca memahami pentingnya keterbukaan dan kepedulian terhadap kesehatan mental.",
-    publisher: "Bukunesia",
+    synopsis: "Mengisahkan kehidupan Dewa, seorang pengacara sukses yang bekerja sebagai partner di sebuah kantor hukum ternama di Jakarta. Di balik kesuksesan karier, kekayaan, dan kehidupan pribadinya yang tampak sempurna, Dewa justru merasakan kehampaan dalam dirinya. Berbagai kasus hukum yang ditanganinya, mulai dari gugatan class action terhadap seorang gubernur hingga konflik aksi mogok buruh di sebuah pabrik, membawanya menghadapi berbagai intrik, persaingan, dan dilema moral. Melalui perjalanan tersebut, Dewa mulai mempertanyakan makna kesuksesan, kebenaran, serta tujuan hidup yang sesungguhnya.",
+    publisher: "Literati",
+    tahunTerbit: "2012",
+    isbn: "9786028740296",
     condition: "Preloved",
     language: "Indonesia"
   },
@@ -268,11 +299,13 @@ const products = [
     id: 21,
     title: "White Nights",
     author: "Fyodor Dostoevsky",
-    category: "Klasik",
-    price: 25000,
+    category: "Fiksi, Klasik",
+    price: 40000,
     image: "buku-21.jpeg",
     synopsis: "Seorang pemuda penyendiri bertemu dengan Nastenka pada malam-malam putih di St. Petersburg. Pertemuan tersebut berkembang menjadi hubungan emosional yang dipenuhi harapan dan perasaan cinta.",
     publisher: "Norris Book",
+    tahunTerbit: "2025",
+    isbn: "9786349606554",
     condition: "Baru",
     language: "Inggris"
   }
@@ -375,9 +408,13 @@ function renderProducts() {
     .trim();
 
   let list = products.filter(product => {
+    const productCategories = String(product.category || "")
+      .split(",")
+      .map(category => category.trim());
+
     const categoryMatch =
       activeCategory === "Semua" ||
-      product.category === activeCategory;
+      productCategories.includes(activeCategory);
 
     const searchMatch =
       `${product.title} ${product.author} ${product.category}`
@@ -1282,6 +1319,16 @@ function setupProductDetail() {
               </div>
 
               <div>
+                <dt>Tahun Terbit</dt>
+                <dd id="bookDetailYear"></dd>
+              </div>
+
+              <div>
+                <dt>ISBN</dt>
+                <dd id="bookDetailISBN"></dd>
+              </div>
+
+              <div>
                 <dt>Bahasa</dt>
                 <dd id="bookDetailLanguage"></dd>
               </div>
@@ -1368,6 +1415,12 @@ function setupProductDetail() {
 
     $("bookDetailPublisher").textContent =
       book.publisher || "Belum ditambahkan.";
+
+    $("bookDetailYear").textContent =
+      book.tahunTerbit || "Belum ditambahkan.";
+
+    $("bookDetailISBN").textContent =
+      book.isbn || "Belum ditambahkan.";
 
     $("bookDetailLanguage").textContent =
       book.language || "Belum ditambahkan.";
