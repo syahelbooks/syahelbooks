@@ -1291,3 +1291,8 @@ img { max-width: 100%; display: block; }
 .site-logo img {
   cursor: default;
 }
+/* MENYAMAKAN WARNA BACKGROUND BAGIAN ATAS */
+.header,
+.collection {
+  background-color: var(--sand);
+}
